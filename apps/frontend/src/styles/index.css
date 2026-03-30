@@ -1,0 +1,84 @@
+﻿:root {
+  --app-bg: #f4ede3;
+  --app-bg-accent: #ead9c6;
+  --app-surface: rgba(255, 251, 245, 0.88);
+  --app-surface-strong: #fffaf3;
+  --app-surface-muted: rgba(245, 236, 224, 0.82);
+  --app-border: rgba(103, 74, 52, 0.14);
+  --app-border-strong: rgba(179, 90, 46, 0.22);
+  --app-text: #2f241d;
+  --app-text-muted: #6f5a4a;
+  --app-text-soft: #8a7564;
+  --app-primary: #bc6438;
+  --app-primary-strong: #8f4520;
+  --app-primary-soft: rgba(188, 100, 56, 0.12);
+  --app-success: #357a54;
+  --app-danger: #b4493f;
+  --app-warning: #ad6e24;
+  --app-shadow: 0 24px 70px rgba(74, 49, 31, 0.08);
+  --app-shadow-soft: 0 10px 30px rgba(74, 49, 31, 0.05);
+  --app-radius-xl: 28px;
+  --app-radius-lg: 22px;
+  --app-radius-md: 16px;
+  --app-max-width: 1480px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+}
+
+html {
+  background: var(--app-bg);
+}
+
+body {
+  margin: 0;
+  color: var(--app-text);
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(232, 181, 124, 0.28), transparent 28%),
+    radial-gradient(circle at right center, rgba(190, 128, 81, 0.14), transparent 25%),
+    linear-gradient(180deg, #fbf7f1 0%, var(--app-bg) 100%);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: linear-gradient(rgba(90, 63, 45, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(90, 63, 45, 0.02) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.24), transparent 70%);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+#app {
+  position: relative;
+  z-index: 1;
+}
+
+::selection {
+  background: rgba(188, 100, 56, 0.18);
+}

@@ -1,0 +1,81 @@
+﻿:root {
+  --el-color-primary: var(--app-primary);
+  --el-color-primary-light-3: #cf8a63;
+  --el-color-primary-light-5: #dda98d;
+  --el-color-primary-light-7: #ecd1c1;
+  --el-color-primary-light-8: #f2ded2;
+  --el-color-primary-light-9: #f8eee7;
+  --el-color-primary-dark-2: var(--app-primary-strong);
+  --el-bg-color: var(--app-surface-strong);
+  --el-bg-color-page: transparent;
+  --el-bg-color-overlay: var(--app-surface-strong);
+  --el-fill-color-blank: var(--app-surface-strong);
+  --el-fill-color-light: rgba(188, 100, 56, 0.06);
+  --el-fill-color-lighter: rgba(188, 100, 56, 0.04);
+  --el-fill-color-extra-light: rgba(188, 100, 56, 0.03);
+  --el-text-color-primary: var(--app-text);
+  --el-text-color-regular: var(--app-text-muted);
+  --el-text-color-secondary: var(--app-text-soft);
+  --el-border-color: var(--app-border);
+  --el-border-color-light: rgba(103, 74, 52, 0.08);
+  --el-border-color-lighter: rgba(103, 74, 52, 0.05);
+  --el-border-radius-base: 14px;
+  --el-border-radius-round: 999px;
+  --el-box-shadow-light: var(--app-shadow-soft);
+  --el-mask-color: rgba(47, 36, 29, 0.45);
+}
+
+.el-button {
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.el-button--primary {
+  box-shadow: 0 12px 28px rgba(188, 100, 56, 0.22);
+}
+
+.el-card,
+.el-alert,
+.el-table,
+.el-input__wrapper,
+.el-select__wrapper,
+.el-empty,
+.el-skeleton,
+.el-menu {
+  border-color: var(--app-border);
+}
+
+.el-card {
+  background: var(--app-surface);
+  box-shadow: var(--app-shadow-soft);
+}
+
+.el-menu {
+  --el-menu-bg-color: transparent;
+  --el-menu-hover-bg-color: rgba(188, 100, 56, 0.09);
+  --el-menu-active-color: var(--app-primary-strong);
+  --el-menu-text-color: var(--app-text-muted);
+  --el-menu-border-color: transparent;
+}
+
+.el-menu-item {
+  border-radius: 14px;
+  margin-bottom: 8px;
+}
+
+.el-table {
+  --el-table-bg-color: rgba(255, 251, 245, 0.78);
+  --el-table-tr-bg-color: rgba(255, 251, 245, 0.78);
+  --el-table-header-bg-color: rgba(244, 234, 222, 0.82);
+  --el-table-row-hover-bg-color: rgba(188, 100, 56, 0.08);
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.el-alert {
+  background: rgba(250, 236, 224, 0.85);
+}
+
+.el-tag {
+  font-weight: 600;
+}

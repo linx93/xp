@@ -1,0 +1,16 @@
+﻿{
+  "name": "@ai-share/mcp-server",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "node --experimental-strip-types ./src/index.ts",
+    "seed": "node --experimental-strip-types ./src/seed-sample.ts",
+    "crawl:jd": "node --experimental-strip-types ./src/integrations/jd/crawl-jd-toys-browser.ts",
+    "crawl:jd:browser": "node --experimental-strip-types ./src/integrations/jd/crawl-jd-toys-browser.ts",
+    "test": "node --experimental-strip-types ./tests/run-tests.ts"
+  },
+  "dependencies": {
+    "playwright-core": "^1.58.2"
+  }
+}

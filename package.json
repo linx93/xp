@@ -1,0 +1,14 @@
+{
+  "name": "ai-share-demo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "npm run test --workspace @ai-share/shared",
+    "test:shared": "npm run test --workspace @ai-share/shared"
+  }
+}
